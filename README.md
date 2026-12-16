@@ -224,9 +224,9 @@ When adding a new cloud provider:
 
 | Name | Description | Tags | Domains | Subnets |
 |------|-------------|------|---------|----------|
-| Akamai | A content delivery network and cloud services provider that delivers web and internet security services. | cloud | 81 | 6144 |
+| Akamai | A content delivery network and cloud services provider that delivers web and internet security services. | cloud | 81 | 6148 |
 | Alibaba Cloud | A Chinese cloud computing company and subsidiary of Alibaba Group, providing cloud services and infrastructure. | cloud | 469 | 89 |
-| Amazon Web Services | A comprehensive cloud computing platform provided by Amazon, offering infrastructure services, storage, and computing power. | cloud | 250 | 15628 |
+| Amazon Web Services | A comprehensive cloud computing platform provided by Amazon, offering infrastructure services, storage, and computing power. | cloud | 250 | 15625 |
 | Arvancloud | An Iranian cloud computing and content delivery network provider offering cloud infrastructure and CDN services. | cdn | 1 | 25 |
 | Backblaze | A cloud storage and backup service provider offering data backup and cloud storage solutions. | cloud | 2 | 46 |
 | Baidu Cloud Acceleration (百度云加速) | A Chinese content delivery network and cloud acceleration service provided by Baidu. | cdn | 132 | 0 |
@@ -234,7 +234,7 @@ When adding a new cloud provider:
 | CacheFly | A content delivery network provider offering global CDN services. | cdn | 0 | 79 |
 | CDNetworks (씨디네트웍스) | A Korean content delivery network provider offering CDN and cloud services. | cdn | 0 | 3 |
 | Cisco | A multinational technology corporation that designs, manufactures, and sells networking hardware, software, and telecommunications equipment. | cloud | 121 | 694 |
-| Cloudflare | A web infrastructure and security company providing content delivery network services, DDoS mitigation, and web security solutions. | waf | 76 | 3061 |
+| Cloudflare | A web infrastructure and security company providing content delivery network services, DDoS mitigation, and web security solutions. | waf | 76 | 3035 |
 | Amazon CloudFront | A content delivery network service provided by Amazon Web Services that delivers data, videos, applications, and APIs to customers globally. | cdn | 0 | 184 |
 | DDoS Guard | A DDoS protection and content delivery network service provider. | cdn | 0 | 18 |
 | Dell | A multinational technology company that develops, sells, repairs, and supports computers and related products and services. | cloud | 210 | 127 |
@@ -244,9 +244,9 @@ When adding a new cloud provider:
 | Fastly | A content delivery network and edge cloud platform that provides edge computing, security, and performance services. | cdn | 9 | 1192 |
 | Gabia (가비아) | A Korean cloud hosting and infrastructure provider. | cloud | 0 | 59 |
 | G-Core Labs | A content delivery network and cloud infrastructure provider offering CDN, cloud computing, and edge services. | cdn | 0 | 1403 |
-| GitHub | A web-based platform for version control and collaboration using Git, providing hosting for software development and code repositories. | cdn | 66 | 6770 |
+| GitHub | A web-based platform for version control and collaboration using Git, providing hosting for software development and code repositories. | cdn | 66 | 5786 |
 | GoCache | A Brazilian content delivery network provider offering CDN services. | cdn | 0 | 25 |
-| Google Cloud | A suite of cloud computing services provided by Google, including infrastructure, platform, and software services for businesses and developers. | cloud | 1105 | 2029 |
+| Google Cloud | A suite of cloud computing services provided by Google, including infrastructure, platform, and software services for businesses and developers. | cloud | 1108 | 2034 |
 | Hewlett Packard Enterprise | A multinational enterprise information technology company that provides servers, storage, networking, and cloud services. | cloud | 16 | 43 |
 | Heroku | A cloud platform as a service that enables developers to build, run, and operate applications entirely in the cloud. | cloud | 12 | 0 |
 | Hetzner | A German cloud hosting provider offering dedicated servers, cloud instances, and storage solutions. | cloud | 15 | 124 |
@@ -254,7 +254,7 @@ When adding a new cloud provider:
 | Huawei | A Chinese multinational technology corporation that designs, develops, and sells telecommunications equipment, consumer electronics, and cloud services. | cloud | 345 | 279 |
 | IBM | A multinational technology corporation that provides hardware, software, cloud computing, and consulting services. | cloud | 20 | 402 |
 | iboss | A cloud security company providing secure web gateway, CASB, and zero trust network access services. | security | 0 | 72 |
-| Imperva | A cybersecurity company that provides web application firewall, DDoS protection, and data security solutions. | waf | 1 | 387 |
+| Imperva | A cybersecurity company that provides web application firewall, DDoS protection, and data security solutions. | waf | 1 | 386 |
 | Kamatera | A cloud infrastructure provider offering virtual private servers, cloud servers, and managed cloud services. | cloud | 1 | 205 |
 | KINX (한국인터넷인프라) | A Korean content delivery network and cloud infrastructure provider. | cdn | 0 | 137 |
 | KT Cloud (KT클라우드) | A Korean cloud computing service provided by KT Corporation. | cloud | 0 | 18 |
@@ -263,7 +263,7 @@ When adding a new cloud provider:
 | Microsoft | A multinational technology corporation that develops, manufactures, licenses, supports and sells computer software, consumer electronics and personal computers. Known for products like Windows, Office, Azure cloud services, and Xbox. | cloud | 765 | 46827 |
 | Microsoft 365 | A cloud-based productivity suite provided by Microsoft, including Office applications and cloud services. | cloud | 173 | 81 |
 | Naver Cloud Platform (네이버 클라우드 플랫폼) | A Korean cloud computing platform provided by Naver Corporation. | cloud | 0 | 73 |
-| NHN Cloud (NHN클라우드) | A Korean cloud computing platform provided by NHN Corporation. | cloud | 0 | 129 |
+| NHN Cloud (NHN클라우드) | A Korean cloud computing platform provided by NHN Corporation. | cloud | 0 | 127 |
 | OVHcloud | A French cloud computing company that provides web hosting, dedicated servers, and cloud infrastructure services. | cloud | 3 | 766 |
 | Oracle | A multinational technology corporation that provides database software, cloud engineering systems, and enterprise software products. | cloud | 19 | 2939 |
 | Qrator | A DDoS protection and content delivery network service provider. | cdn | 0 | 24 |
@@ -275,14 +275,14 @@ When adding a new cloud provider:
 | SK Broadband (SK브로드밴드) | A Korean telecommunications company offering CDN services. | cdn | 0 | 18 |
 | StormWall | A DDoS protection and web application firewall service provider. | cdn | 0 | 18 |
 | Sucuri | A website security and web application firewall service provider. | waf | 0 | 19 |
-| Tencent Cloud (腾讯云) | A Chinese cloud computing service provider and subsidiary of Tencent, offering cloud infrastructure and platform services. | cloud | 706 | 418 |
+| Tencent Cloud (腾讯云) | A Chinese cloud computing service provider and subsidiary of Tencent, offering cloud infrastructure and platform services. | cloud | 706 | 419 |
 | United Kingdom Ministry of Defence | A U.K. government department responsible for implementing the defence policy of the United Kingdom and managing the British Armed Forces. | gov | 1 | 0 |
 | UpCloud | A Finnish cloud infrastructure provider offering high-performance cloud servers. | cloud | 0 | 56 |
-| Vultr | A global cloud hosting provider offering SSD-based cloud compute, bare metal, and managed Kubernetes. | cloud | 0 | 913 |
+| Vultr | A global cloud hosting provider offering SSD-based cloud compute, bare metal, and managed Kubernetes. | cloud | 0 | 911 |
 | Wasabi | A cloud storage provider offering hot cloud storage services with high performance and low cost. | cloud | 1 | 19 |
 | X4B | A DDoS protection and content delivery network service provider. | cdn | 0 | 3 |
 | Yandex Cloud | Russian cloud computing and internet services provider, offering infrastructure, storage, and various digital services. | cloud | 157 | 106 |
-| Zoho | An Indian software company that provides cloud-based business software and productivity tools including CRM, email, and office suites. | cloud | 13 | 101 |
+| Zoho | An Indian software company that provides cloud-based business software and productivity tools including CRM, email, and office suites. | cloud | 13 | 100 |
 | Zscaler | A cloud security company providing secure internet access, cloud security, and zero trust network access services. | cloud | 0 | 316 |
 <!--ENDPROVIDERTABLE-->
 
