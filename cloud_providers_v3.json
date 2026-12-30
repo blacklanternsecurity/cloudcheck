@@ -577,7 +577,10 @@
    "143.42.64.0/20",
    "143.42.96.0/19",
    "151.236.216.0/21",
+   "156.13.221.0/24",
    "156.13.222.0/24",
+   "156.13.37.0/24",
+   "156.13.38.0/24",
    "162.216.16.0/22",
    "163.156.2.0/23",
    "163.156.4.0/23",
@@ -3539,6 +3542,7 @@
    "2600:1404:200::/48",
    "2600:1404:27::/48",
    "2600:1404:2e00::/48",
+   "2600:1404:5400::/48",
    "2600:1404:5::/48",
    "2600:1404:600::/48",
    "2600:1404:6400::/48",
@@ -6274,7 +6278,7 @@
    "srtcdn.net",
    "tl88.net"
   ],
-  "last_updated": 1798526194.8103871,
+  "last_updated": 1798612546.7076683,
   "long_description": "A content delivery network and cloud services provider that delivers web and internet security services.",
   "name": "Akamai",
   "org_ids": [
@@ -6333,6 +6337,9 @@
    "202.128.233.0/24",
    "203.107.48.0/22",
    "205.198.43.0/24",
+   "205.198.45.0/24",
+   "205.198.46.0/23",
+   "209.146.118.0/24",
    "2401:8680:4004::/46",
    "2401:8680:4100::/47",
    "2401:8680:4102::/48",
@@ -6857,7 +6864,7 @@
    "ztna-dingtalk.com",
    "zuodao.com"
   ],
-  "last_updated": 1798526184.7254832,
+  "last_updated": 1798612545.992622,
   "long_description": "A Chinese cloud computing company and subsidiary of Alibaba Group, providing cloud services and infrastructure.",
   "name": "Alibaba",
   "org_ids": [
@@ -12222,6 +12229,7 @@
    "194.21.64.0/18",
    "194.234.0.0/15",
    "194.238.73.0/24",
+   "194.242.132.0/23",
    "194.28.129.0/24",
    "194.28.46.0/23",
    "194.29.54.0/24",
@@ -15683,7 +15691,11 @@
    "2600:f0f0:c004::/47",
    "2600:f0f0:c040::/45",
    "2600:f0f0:c048::/47",
+   "2600:f0f0:c107::/48",
+   "2600:f0f0:c11b::/48",
    "2600:f0f0:c121::/48",
+   "2600:f0f0:c12b::/48",
+   "2600:f0f0:c13f::/48",
    "2600:f0f0:c145::/48",
    "2600:f0f0:c1fc::/47",
    "2600:f0f0:e00::/46",
@@ -16086,6 +16098,7 @@
    "2605:9cc0:492::/47",
    "2605:9cc0:64d::/48",
    "2605:9cc0::/46",
+   "2605:9cc0:c08::/48",
    "2605:9cc0:c0c::/48",
    "2605:9cc0:f03e::/48",
    "2605:a7c0:100::/45",
@@ -18897,6 +18910,7 @@
    "31.43.160.0/23",
    "31.56.107.0/24",
    "31.56.126.0/24",
+   "31.56.230.0/24",
    "31.56.8.0/21",
    "31.57.114.0/24",
    "31.57.116.0/24",
@@ -20133,7 +20147,7 @@
    "52.222.128.0/17",
    "52.223.0.0/18",
    "52.223.64.0/24",
-   "52.223.67.0/24",
+   "52.223.66.0/23",
    "52.223.68.0/24",
    "52.223.80.0/20",
    "52.223.96.0/19",
@@ -22711,7 +22725,7 @@
    "z.cn",
    "zappos"
   ],
-  "last_updated": 1798526187.0482216,
+  "last_updated": 1798612561.7768018,
   "long_description": "A comprehensive cloud computing platform provided by Amazon, offering infrastructure services, storage, and computing power.",
   "name": "Amazon",
   "org_ids": [
@@ -22783,7 +22797,7 @@
   "domains": [
    "arvancloud.ir"
   ],
-  "last_updated": 1798526184.8557184,
+  "last_updated": 1798612546.226062,
   "long_description": "An Iranian cloud computing and content delivery network provider offering cloud infrastructure and CDN services.",
   "name": "Arvancloud",
   "org_ids": [
@@ -22856,7 +22870,7 @@
    "backblaze.com",
    "backblazeb2.com"
   ],
-  "last_updated": 1798526184.3715699,
+  "last_updated": 1798612549.8434656,
   "long_description": "A cloud storage and backup service provider offering data backup and cloud storage solutions.",
   "name": "Backblaze",
   "org_ids": [
@@ -22882,6 +22896,7 @@
    "adx.xiaodutv.com",
    "afd.baidu.com",
    "afdconf.baidu.com",
+   "aipage.cn",
    "aipage.com",
    "antpcdn.com",
    "apollo.auto",
@@ -22898,6 +22913,7 @@
    "baiducontent.com",
    "baidupcs.com",
    "baidustatic.com",
+   "baiduyijian.com",
    "baiduyuncdn.cn",
    "baiduyuncdn.com",
    "baiduyuncdn.net",
@@ -22908,6 +22924,7 @@
    "bce-cdn.com",
    "bce-cdn.net",
    "bcebos.com",
+   "bcehost.com",
    "bcelive.com",
    "bdcloudapi.com",
    "bdimg.com",
@@ -22929,6 +22946,7 @@
    "cpro.baidustatic.com",
    "cpu.baidu.com",
    "cstm.baidu.com",
+   "cysuo.com",
    "dlnel.com",
    "dlnel.org",
    "drmcmm.baidu.com",
@@ -23010,7 +23028,7 @@
    "yoojia.com",
    "zz.bdstatic.com"
   ],
-  "last_updated": 1798526183.883432,
+  "last_updated": 1798612545.1780252,
   "long_description": "A Chinese content delivery network and cloud acceleration service provided by Baidu.",
   "name": "Baidu",
   "org_ids": [
@@ -23061,7 +23079,7 @@
    "91.200.176.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526183.9300094,
+  "last_updated": 1798612545.5339282,
   "long_description": "A global content delivery network and edge platform.",
   "name": "Bunnycdn",
   "org_ids": [
@@ -23160,7 +23178,7 @@
    "75.102.42.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526185.521455,
+  "last_updated": 1798612545.590121,
   "long_description": "A content delivery network provider offering global CDN services.",
   "name": "Cachefly",
   "org_ids": [
@@ -23184,7 +23202,7 @@
    "211.43.147.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526182.7165453,
+  "last_updated": 1798612546.0258584,
   "long_description": "A Korean content delivery network provider offering CDN and cloud services.",
   "name": "Cdnetworks",
   "org_ids": [
@@ -24062,7 +24080,7 @@
    "wifi-mx.com",
    "youtubecisco.com"
   ],
-  "last_updated": 1798526183.196676,
+  "last_updated": 1798612545.6326501,
   "long_description": "A multinational technology corporation that designs, manufactures, and sells networking hardware, software, and telecommunications equipment.",
   "name": "Cisco",
   "org_ids": [
@@ -24284,6 +24302,7 @@
    "138.226.234.0/24",
    "138.249.126.0/24",
    "138.249.148.0/24",
+   "138.249.21.0/24",
    "138.5.248.0/24",
    "139.64.234.0/23",
    "14.102.228.0/23",
@@ -26769,6 +26788,7 @@
    "2606:54c2:1::/48",
    "2606:54c2:1f::/48",
    "2606:54c2:2::/47",
+   "2606:54c2:5::/48",
    "2606:54c2:9::/48",
    "2606:54c3::/45",
    "2606:ae80:10::/48",
@@ -27194,7 +27214,6 @@
    "94.140.0.0/24",
    "94.156.10.0/24",
    "94.177.26.0/24",
-   "94.194.72.0/21",
    "94.198.89.0/24",
    "94.247.142.0/24",
    "95.135.36.0/24",
@@ -27279,7 +27298,7 @@
    "warp.plus",
    "workers.dev"
   ],
-  "last_updated": 1798526192.537215,
+  "last_updated": 1798612553.212929,
   "long_description": "A web infrastructure and security company providing content delivery network services, DDoS mitigation, and web security solutions.",
   "name": "Cloudflare",
   "org_ids": [
@@ -27494,7 +27513,7 @@
    "99.86.0.0/16"
   ],
   "domains": [],
-  "last_updated": 1798526184.2936454,
+  "last_updated": 1798612548.7260993,
   "long_description": "A content delivery network service provided by Amazon Web Services that delivers data, videos, applications, and APIs to customers globally.",
   "name": "Cloudfront",
   "org_ids": [],
@@ -27532,7 +27551,7 @@
    "95.129.238.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526184.5364318,
+  "last_updated": 1798612545.871581,
   "long_description": "A DDoS protection and content delivery network service provider.",
   "name": "DDoSGuard",
   "org_ids": [
@@ -27672,6 +27691,7 @@
    "198.161.247.0/24",
    "199.245.235.0/24",
    "204.75.144.0/23",
+   "2400:c3c0:f200::/48",
    "2400:c3c0:f210::/48",
    "2400:c3c0:f220::/48",
    "2400:c3c0:f500::/48",
@@ -27904,7 +27924,7 @@
    "studiodell.com",
    "vce.com"
   ],
-  "last_updated": 1798526183.821472,
+  "last_updated": 1798612545.187497,
   "long_description": "A multinational technology company that develops, sells, repairs, and supports computers and related products and services.",
   "name": "Dell",
   "org_ids": [
@@ -28258,7 +28278,7 @@
    "nginxconfig.io",
    "ondigitalocean.com"
   ],
-  "last_updated": 1798526183.3439574,
+  "last_updated": 1798612546.407205,
   "long_description": "A cloud infrastructure provider offering virtual private servers, managed databases, and other cloud services for developers and businesses.",
   "name": "DigitalOcean",
   "org_ids": [
@@ -29410,8 +29430,8 @@
    "128.216.32.0/19",
    "128.216.64.0/18",
    "128.25.0.0/16",
-   "128.26.108.0/23",
-   "128.26.110.0/24",
+   "128.26.108.0/22",
+   "128.26.112.0/24",
    "128.26.116.0/24",
    "128.26.118.0/23",
    "128.26.120.0/22",
@@ -32530,6 +32550,7 @@
    "150.196.199.0/24",
    "150.196.2.0/24",
    "150.196.20.0/22",
+   "150.196.205.0/24",
    "150.196.206.0/23",
    "150.196.208.0/21",
    "150.196.216.0/24",
@@ -34095,7 +34116,7 @@
    "198.218.49.0/24",
    "198.218.5.0/24",
    "198.218.52.0/24",
-   "198.218.54.0/24",
+   "198.218.54.0/23",
    "198.218.56.0/23",
    "198.218.61.0/24",
    "198.218.65.0/24",
@@ -34646,7 +34667,6 @@
    "205.106.80.0/21",
    "205.106.82.0/24",
    "205.106.87.0/24",
-   "205.107.148.0/24",
    "205.107.220.0/22",
    "205.107.228.0/22",
    "205.107.57.0/24",
@@ -36141,15 +36161,11 @@
    "214.44.192.0/18",
    "214.44.32.0/19",
    "214.44.80.0/21",
-   "214.45.224.0/20",
-   "214.45.240.0/21",
+   "214.45.224.0/19",
    "214.45.241.0/24",
    "214.45.242.0/23",
    "214.45.245.0/24",
    "214.45.246.0/23",
-   "214.45.248.0/23",
-   "214.45.250.0/24",
-   "214.45.252.0/22",
    "214.47.0.0/17",
    "214.47.128.0/18",
    "214.47.192.0/23",
@@ -38103,7 +38119,7 @@
    "mil",
    "war.gov"
   ],
-  "last_updated": 1798526300.0100627,
+  "last_updated": 1798612641.6087465,
   "long_description": "A U.S. government agency responsible for coordinating and supervising all agencies and functions of the government directly related to national security and the United States Armed Forces.",
   "name": "DoD",
   "org_ids": [
@@ -38153,7 +38169,7 @@
    "fbijobs.gov",
    "ic3.gov"
   ],
-  "last_updated": 1798526184.1953545,
+  "last_updated": 1798612544.9830449,
   "long_description": "A U.S. government agency that serves as the domestic intelligence and security service, responsible for investigating federal crimes and protecting national security.",
   "name": "FBI",
   "org_ids": [
@@ -39375,7 +39391,7 @@
    "fastlylabs.com",
    "fastlylb.net"
   ],
-  "last_updated": 1798526184.0796654,
+  "last_updated": 1798612546.8703995,
   "long_description": "A content delivery network and edge cloud platform that provides edge computing, security, and performance services.",
   "name": "Fastly",
   "org_ids": [
@@ -39455,7 +39471,7 @@
    "222.236.220.0/23"
   ],
   "domains": [],
-  "last_updated": 1798526185.7937171,
+  "last_updated": 1798612552.9246626,
   "long_description": "A Korean cloud hosting and infrastructure provider.",
   "name": "Gabia",
   "org_ids": [
@@ -39877,6 +39893,7 @@
    "2a02:2278:fffd:6::186/128",
    "2a02:a58:10:30::2/128",
    "2a02:a58:11:30::2/128",
+   "2a02:b60:42:8::242/128",
    "2a02:f040:7:2::6/128",
    "2a02:f040:a::12/128",
    "2a03:32c0:3008:4006::74/128",
@@ -40384,6 +40401,7 @@
    "62.112.222.52/32",
    "62.112.222.96/32",
    "62.112.223.4/31",
+   "62.201.196.242/32",
    "62.209.27.232/32",
    "66.248.195.0/24",
    "68.164.67.0/24",
@@ -40886,7 +40904,7 @@
    "96.62.73.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526185.5274613,
+  "last_updated": 1798612545.1754096,
   "long_description": "A content delivery network and cloud infrastructure provider offering CDN, cloud computing, and edge services.",
   "name": "Gcore",
   "org_ids": [
@@ -46788,7 +46806,7 @@
    "52.67.255.165/32"
   ],
   "domains": [],
-  "last_updated": 1798526185.300743,
+  "last_updated": 1798612546.4046624,
   "long_description": "A Brazilian content delivery network provider offering CDN services.",
   "name": "Gocache",
   "org_ids": [],
@@ -50019,7 +50037,7 @@
    "ytimg.com",
    "zukunftswerkstatt.de"
   ],
-  "last_updated": 1798526183.8778324,
+  "last_updated": 1798612545.8677502,
   "long_description": "A suite of cloud computing services provided by Google, including infrastructure, platform, and software services for businesses and developers.",
   "name": "Google",
   "org_ids": [
@@ -50142,7 +50160,7 @@
    "hpecyber.com",
    "hpefonts.s3.amazonaws.com"
   ],
-  "last_updated": 1798526184.5978475,
+  "last_updated": 1798612545.0531142,
   "long_description": "A multinational enterprise information technology company that provides servers, storage, networking, and cloud services.",
   "name": "HPE",
   "org_ids": [
@@ -50172,7 +50190,7 @@
    "herokucharge.com",
    "herokussl.com"
   ],
-  "last_updated": 1798526184.3726785,
+  "last_updated": 1798612544.763852,
   "long_description": "A cloud platform as a service that enables developers to build, run, and operate applications entirely in the cloud.",
   "name": "Heroku",
   "org_ids": [],
@@ -50333,7 +50351,7 @@
    "your-storagebox.de",
    "your-storageshare.de"
   ],
-  "last_updated": 1798526182.63244,
+  "last_updated": 1798612546.0403984,
   "long_description": "A German cloud hosting provider offering dedicated servers, cloud instances, and storage solutions.",
   "name": "Hetzner",
   "org_ids": [
@@ -50419,7 +50437,7 @@
    "66.232.144.0/22"
   ],
   "domains": [],
-  "last_updated": 1798526184.1346047,
+  "last_updated": 1798612545.1835306,
   "long_description": "A Korean cloud hosting and infrastructure provider.",
   "name": "Hostway",
   "org_ids": [
@@ -51071,7 +51089,7 @@
    "y43f6.cn",
    "z95rr.cn"
   ],
-  "last_updated": 1798526185.3260636,
+  "last_updated": 1798612545.9786131,
   "long_description": "A Chinese multinational technology corporation that designs, develops, and sells telecommunications equipment, consumer electronics, and cloud services.",
   "name": "Huawei",
   "org_ids": [
@@ -51579,7 +51597,7 @@
    "weather",
    "weatherchannel"
   ],
-  "last_updated": 1798526206.6652145,
+  "last_updated": 1798612568.4953427,
   "long_description": "A multinational technology corporation that provides hardware, software, cloud computing, and consulting services.",
   "name": "IBM",
   "org_ids": [
@@ -51698,7 +51716,7 @@
    "97.64.56.0/21"
   ],
   "domains": [],
-  "last_updated": 1798526182.927381,
+  "last_updated": 1798612546.753009,
   "long_description": "A cloud security company providing secure web gateway, CASB, and zero trust network access services.",
   "name": "Iboss",
   "org_ids": [
@@ -52106,7 +52124,7 @@
   "domains": [
    "imperva.com"
   ],
-  "last_updated": 1798526184.49067,
+  "last_updated": 1798612545.3660543,
   "long_description": "A cybersecurity company that provides web application firewall, DDoS protection, and data security solutions.",
   "name": "Imperva",
   "org_ids": [
@@ -52333,7 +52351,7 @@
   "domains": [
    "kamatera.com"
   ],
-  "last_updated": 1798526185.7188861,
+  "last_updated": 1798612560.0080059,
   "long_description": "A cloud infrastructure provider offering virtual private servers, cloud servers, and managed cloud services.",
   "name": "Kamatera",
   "org_ids": [
@@ -52494,7 +52512,7 @@
    "63.105.192.0/20"
   ],
   "domains": [],
-  "last_updated": 1798526183.9554322,
+  "last_updated": 1798612545.6280339,
   "long_description": "A Korean content delivery network and cloud infrastructure provider.",
   "name": "Kinx",
   "org_ids": [
@@ -52534,7 +52552,7 @@
    "61.100.72.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526182.6381514,
+  "last_updated": 1798612545.0593212,
   "long_description": "A Korean cloud computing service provided by KT Corporation.",
   "name": "Ktcloud",
   "org_ids": [
@@ -54126,7 +54144,7 @@
    "96.9.228.0/23"
   ],
   "domains": [],
-  "last_updated": 1798526183.2594934,
+  "last_updated": 1798612546.6422606,
   "long_description": "A global hosting and cloud infrastructure provider offering dedicated servers, cloud hosting, and CDN services.",
   "name": "Leaseweb",
   "org_ids": [
@@ -54366,7 +54384,7 @@
    "61.43.236.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526184.6166387,
+  "last_updated": 1798612546.05294,
   "long_description": "A Korean telecommunications company offering CDN services.",
   "name": "Lgtelecom",
   "org_ids": [
@@ -100285,7 +100303,7 @@
    "xbx.lv",
    "yammer.com"
   ],
-  "last_updated": 1798526226.1373005,
+  "last_updated": 1798612569.9774415,
   "long_description": "A multinational technology corporation that develops, manufactures, licenses, supports and sells computer software, consumer electronics and personal computers. Known for products like Windows, Office, Azure cloud services, and Xbox.",
   "name": "Microsoft",
   "org_ids": [
@@ -100569,7 +100587,7 @@
    "yammer.com",
    "yammerusercontent.com"
   ],
-  "last_updated": 1798526185.0261917,
+  "last_updated": 1798612545.693579,
   "long_description": "A cloud-based productivity suite provided by Microsoft, including Office applications and cloud services.",
   "name": "Microsoft365",
   "org_ids": [],
@@ -100661,7 +100679,7 @@
    "61.97.176.0/20"
   ],
   "domains": [],
-  "last_updated": 1798526184.0252829,
+  "last_updated": 1798612546.5999174,
   "long_description": "A Korean cloud computing platform provided by Naver Corporation.",
   "name": "Navercloud",
   "org_ids": [
@@ -100810,7 +100828,7 @@
    "61.42.226.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526184.7312748,
+  "last_updated": 1798612562.1130073,
   "long_description": "A Korean cloud computing platform provided by NHN Corporation.",
   "name": "Nhncloud",
   "org_ids": [
@@ -101242,6 +101260,7 @@
    "208.122.8.0/24",
    "208.64.136.0/21",
    "208.79.138.0/24",
+   "209.102.226.0/24",
    "209.102.230.0/24",
    "209.112.80.0/22",
    "209.126.71.0/24",
@@ -101615,7 +101634,7 @@
    "ovh.com",
    "ovhcloud.com"
   ],
-  "last_updated": 1798526183.935024,
+  "last_updated": 1798612546.8973784,
   "long_description": "A French cloud computing company that provides web hosting, dedicated servers, and cloud infrastructure services.",
   "name": "OVH",
   "org_ids": [
@@ -104741,7 +104760,7 @@
    "sun.com",
    "virtualbox.org"
   ],
-  "last_updated": 1798526205.8818524,
+  "last_updated": 1798612565.8435605,
   "long_description": "A multinational technology corporation that provides database software, cloud engineering systems, and enterprise software products.",
   "name": "Oracle",
   "org_ids": [
@@ -104794,7 +104813,7 @@
    "83.147.21.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526184.138009,
+  "last_updated": 1798612546.8726435,
   "long_description": "A DDoS protection and content delivery network service provider.",
   "name": "Qrator",
   "org_ids": [
@@ -104967,7 +104986,7 @@
    "95.216.116.209/32"
   ],
   "domains": [],
-  "last_updated": 1798526184.702515,
+  "last_updated": 1798612545.5874324,
   "long_description": "A content delivery network and edge computing platform providing CDN services.",
   "name": "Quiccloud",
   "org_ids": [
@@ -105009,7 +105028,7 @@
    "95.173.156.0/22"
   ],
   "domains": [],
-  "last_updated": 1798526182.785054,
+  "last_updated": 1798612545.849127,
   "long_description": "A Russian federal executive body responsible for counterintelligence, internal and border security, counterterrorism, and surveillance.",
   "name": "RUFSO",
   "org_ids": [
@@ -105266,7 +105285,7 @@
   "domains": [
    "rackspace.com"
   ],
-  "last_updated": 1798526184.6709297,
+  "last_updated": 1798612545.4980166,
   "long_description": "A managed cloud computing company that provides hosting, cloud services, and managed infrastructure solutions.",
   "name": "Rackspace",
   "org_ids": [
@@ -105386,7 +105405,7 @@
    "twinprime.com",
    "weinvoiceit.com"
   ],
-  "last_updated": 1798526182.735134,
+  "last_updated": 1798612545.2771113,
   "long_description": "A cloud-based software company that provides customer relationship management services and enterprise cloud computing solutions.",
   "name": "Salesforce",
   "org_ids": [
@@ -105462,7 +105481,7 @@
   "domains": [
    "scaleway.com"
   ],
-  "last_updated": 1798526182.685719,
+  "last_updated": 1798612552.9643233,
   "long_description": "A French cloud computing company that provides virtual private servers, bare metal servers, and cloud infrastructure services.",
   "name": "Scaleway",
   "org_ids": [
@@ -105502,7 +105521,7 @@
    "61.97.0.0/20"
   ],
   "domains": [],
-  "last_updated": 1798526183.5261185,
+  "last_updated": 1798612545.6954834,
   "long_description": "A Korean telecommunications company offering CDN services.",
   "name": "Skbroadband",
   "org_ids": [
@@ -105541,7 +105560,7 @@
    "5.252.32.0/22"
   ],
   "domains": [],
-  "last_updated": 1798526184.1397443,
+  "last_updated": 1798612545.910046,
   "long_description": "A DDoS protection and web application firewall service provider.",
   "name": "Stormwall",
   "org_ids": [
@@ -105580,7 +105599,7 @@
    "72.167.12.0/22"
   ],
   "domains": [],
-  "last_updated": 1798526185.7820659,
+  "last_updated": 1798612544.8587272,
   "long_description": "A website security and web application firewall service provider.",
   "name": "Sucuri",
   "org_ids": [
@@ -105687,7 +105706,7 @@
    "149.41.0.0/18",
    "149.41.128.0/17",
    "149.41.128.0/18",
-   "149.41.192.0/20",
+   "149.41.192.0/19",
    "150.109.0.0/18",
    "150.109.0.0/18",
    "150.109.1.0/24",
@@ -106728,7 +106747,7 @@
    "zcjbgame.com",
    "zhuoyuegame.com"
   ],
-  "last_updated": 1798526183.2827153,
+  "last_updated": 1798612546.3265257,
   "long_description": "A Chinese cloud computing service provider and subsidiary of Tencent, offering cloud infrastructure and platform services.",
   "name": "Tencent",
   "org_ids": [
@@ -106751,7 +106770,7 @@
   "domains": [
    "gov.uk"
   ],
-  "last_updated": 1798526184.9571724,
+  "last_updated": 1798612545.3133395,
   "long_description": "A U.K. government department responsible for implementing the defence policy of the United Kingdom and managing the British Armed Forces.",
   "name": "UKMoD",
   "org_ids": [
@@ -106829,7 +106848,7 @@
    "95.111.192.0/19"
   ],
   "domains": [],
-  "last_updated": 1798526182.7022653,
+  "last_updated": 1798612546.8949807,
   "long_description": "A Finnish cloud infrastructure provider offering high-performance cloud servers.",
   "name": "Upcloud",
   "org_ids": [
@@ -106956,6 +106975,7 @@
    "151.247.223.0/24",
    "152.39.128.0/17",
    "153.52.94.0/24",
+   "154.196.131.0/24",
    "155.103.78.0/24",
    "155.138.128.0/17",
    "157.254.195.0/24",
@@ -107445,7 +107465,6 @@
    "2a0a:6044:ac60::/48",
    "2a0a:bb06:1::/48",
    "2a0a:bb06:2::/48",
-   "2a0a:d685:1e1::/48",
    "2a0a:d685:509::/48",
    "2a0b:64c4::/31",
    "2a0b:64c4::/31",
@@ -107474,11 +107493,12 @@
    "2a0f:f46::/31",
    "2a10:1c80::/29",
    "2a10:2500::/29",
-   "2a10:ccc1:405::/48",
-   "2a10:ccc1:460::/48",
-   "2a10:ccc1:489::/48",
-   "2a10:ccc1:4f1::/48",
-   "2a10:ccc1:7e4::/48",
+   "2a10:ccc1:41b::/48",
+   "2a10:ccc1:41d::/48",
+   "2a10:ccc1:468::/48",
+   "2a10:ccc1:4b3::/48",
+   "2a10:ccc1:4de::/48",
+   "2a10:ccc1:7c9::/48",
    "2a10:fa80:110::/46",
    "2a10:fa80:11f::/48",
    "2a10:fa80:150::/48",
@@ -107664,7 +107684,6 @@
    "46.203.155.0/24",
    "46.203.22.0/24",
    "46.203.222.0/24",
-   "46.203.3.0/24",
    "46.203.32.0/24",
    "46.203.44.0/24",
    "46.203.47.0/24",
@@ -107763,6 +107782,7 @@
    "82.39.209.0/24",
    "82.39.211.0/24",
    "82.41.117.0/24",
+   "82.41.178.0/24",
    "82.47.157.0/24",
    "82.47.182.0/24",
    "82.47.191.0/24",
@@ -107835,6 +107855,7 @@
    "91.208.61.0/24",
    "91.216.138.0/24",
    "91.218.124.0/22",
+   "91.221.117.0/24",
    "91.222.133.0/24",
    "91.229.228.0/24",
    "91.232.136.0/22",
@@ -107843,7 +107864,7 @@
    "92.112.144.0/24",
    "92.112.147.0/24",
    "92.112.22.0/24",
-   "92.112.38.0/23",
+   "92.112.39.0/24",
    "92.113.105.0/24",
    "92.113.114.0/24",
    "92.113.14.0/24",
@@ -107884,7 +107905,6 @@
    "95.134.194.0/23",
    "95.134.20.0/24",
    "95.134.29.0/24",
-   "95.134.31.0/24",
    "95.134.40.0/24",
    "95.134.52.0/23",
    "95.134.63.0/24",
@@ -107909,7 +107929,7 @@
    "96.62.115.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526184.269661,
+  "last_updated": 1798612565.3617613,
   "long_description": "A global cloud hosting provider offering SSD-based cloud compute, bare metal, and managed Kubernetes.",
   "name": "Vultr",
   "org_ids": [
@@ -107951,7 +107971,7 @@
   "domains": [
    "wasabi.com"
   ],
-  "last_updated": 1798526184.275924,
+  "last_updated": 1798612546.0868444,
   "long_description": "A cloud storage provider offering hot cloud storage services with high performance and low cost.",
   "name": "Wasabi",
   "org_ids": [
@@ -107975,7 +107995,7 @@
    "103.77.224.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526184.0013924,
+  "last_updated": 1798612544.8561854,
   "long_description": "A DDoS protection and content delivery network service provider.",
   "name": "X4b",
   "org_ids": [
@@ -108037,6 +108057,7 @@
    "213.165.200.0/21",
    "217.198.168.0/21",
    "217.28.224.0/20",
+   "2a02:6b8:215::/48",
    "2a02:6bf:8000::/34",
    "2a02:6bf:8000::/34",
    "2a02:6bf:8005::/48",
@@ -108270,7 +108291,7 @@
    "ydb.tech",
    "yndx.net"
   ],
-  "last_updated": 1798526184.1236382,
+  "last_updated": 1798612546.0612476,
   "long_description": "Russian cloud computing and internet services provider, offering infrastructure, storage, and various digital services.",
   "name": "Yandex",
   "org_ids": [
@@ -108320,6 +108341,7 @@
    "136.143.172.0/23",
    "136.143.174.0/24",
    "136.143.176.0/20",
+   "136.143.178.0/24",
    "136.143.184.0/24",
    "136.143.186.0/24",
    "136.143.188.0/24",
@@ -108337,6 +108359,8 @@
    "160.32.188.0/23",
    "165.173.128.0/19",
    "165.173.128.0/23",
+   "165.173.152.0/21",
+   "165.173.152.0/24",
    "165.173.160.0/23",
    "165.173.164.0/22",
    "165.173.168.0/21",
@@ -108421,7 +108445,7 @@
    "zohouniversity.com",
    "zohowebstatic.com"
   ],
-  "last_updated": 1798526183.198067,
+  "last_updated": 1798612546.6526752,
   "long_description": "An Indian software company that provides cloud-based business software and productivity tools including CRM, email, and office suites.",
   "name": "Zoho",
   "org_ids": [
@@ -108762,7 +108786,7 @@
    "98.98.28.0/24"
   ],
   "domains": [],
-  "last_updated": 1798526186.3372831,
+  "last_updated": 1798612545.419662,
   "long_description": "A cloud security company providing secure internet access, cloud security, and zero trust network access services.",
   "name": "Zscaler",
   "org_ids": [],
