@@ -19,7 +19,7 @@ jobs:
       contents: read
       actions: read
       pull-requests: read
-    uses: blacklanternsecurity/release-workflows/.github/workflows/release-check.yml@2c89f8fec9414c1912e66f48f951ebc43d7facd4 # v1.5.1
+    uses: blacklanternsecurity/release-workflows/.github/workflows/release-check.yml@b1532eb51105946a19d449b41d85360879747df6 # v1.6.0
     with:
       image: blacklanternsecurity/cloudcheck
       direct-push-paths: cloud_providers_v3.json README.md
@@ -37,7 +37,7 @@ jobs:
     needs: tests
     permissions:
       contents: read
-    uses: blacklanternsecurity/release-workflows/.github/workflows/maturin-wheels.yml@2c89f8fec9414c1912e66f48f951ebc43d7facd4 # v1.5.1
+    uses: blacklanternsecurity/release-workflows/.github/workflows/maturin-wheels.yml@b1532eb51105946a19d449b41d85360879747df6 # v1.6.0
     with:
       # No s390x wheel has ever been published for cloudcheck.
       targets: '{"linux": ["x86_64", "x86", "aarch64", "armv7", "ppc64le"], "musllinux": ["x86_64", "x86", "aarch64", "armv7"], "windows": ["x64", "x86"], "macos": ["x86_64", "aarch64"]}'
@@ -73,7 +73,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: blacklanternsecurity/release-workflows/.github/workflows/crates.yml@2c89f8fec9414c1912e66f48f951ebc43d7facd4 # v1.5.1
+    uses: blacklanternsecurity/release-workflows/.github/workflows/crates.yml@b1532eb51105946a19d449b41d85360879747df6 # v1.6.0
     with:
       version: ${{ needs.check.outputs.version }}
 
@@ -83,7 +83,7 @@ jobs:
     if: needs.check.outputs.release == 'true'
     permissions:
       contents: read
-    uses: blacklanternsecurity/release-workflows/.github/workflows/docker.yml@2c89f8fec9414c1912e66f48f951ebc43d7facd4 # v1.5.1
+    uses: blacklanternsecurity/release-workflows/.github/workflows/docker.yml@b1532eb51105946a19d449b41d85360879747df6 # v1.6.0
     with:
       image: blacklanternsecurity/cloudcheck
       version: ${{ needs.check.outputs.version }}
@@ -100,7 +100,7 @@ jobs:
     if: needs.check.outputs.release == 'true'
     permissions:
       contents: read
-    uses: blacklanternsecurity/release-workflows/.github/workflows/publish.yml@2c89f8fec9414c1912e66f48f951ebc43d7facd4 # v1.5.1
+    uses: blacklanternsecurity/release-workflows/.github/workflows/publish.yml@b1532eb51105946a19d449b41d85360879747df6 # v1.6.0
     with:
       tag: ${{ needs.check.outputs.tag }}
       version: ${{ needs.check.outputs.version }}
